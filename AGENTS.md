@@ -86,7 +86,7 @@ and remote DOI checks remain unimplemented follow-ups. CI runs on documentation-
 ## Deposition and archival
 
 The authoritative federation-wide strategy is
-[`docs/DEPOSITION-STRATEGY.md`](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/blob/main/docs/DEPOSITION-STRATEGY.md)
+[`docs/DEPOSITION-STRATEGY.md`](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/blob/66b935c433cae60e184af0ce3a1c9661b794ecb9/docs/DEPOSITION-STRATEGY.md)
 in FAIR-bioHeaders-Specification. K-REx is first choice for white papers,
 technical reports and grey literature; CaltechDATA is the proposed primary
 destination for microPublication-linked genomic datasets; Zenodo archives
