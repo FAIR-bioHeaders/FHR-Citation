@@ -5,6 +5,8 @@ citations, and the specification/software DOI for direct use of those resources.
 The v0.3 documentation release is historical; current maintenance preserves
 registered bibliographic identities and stable entry keys.
 
+Find version DOIs for software, workflows and datasets in the [external deposit index](docs/EXTERNAL-DEPOSITS.md), which also tracks CaltechDATA source records and published K-REx materials as they become available.
+
 [Download citation.bib](citation.bib) or copy the Chicago bibliography entries below.
 Existing BibTeX keys are preserved. The preprint remains available as a historical
 resource; prefer the published paper when describing the standard.
