@@ -5,7 +5,7 @@ citations, and the specification/software DOI for direct use of those resources.
 The v0.3 documentation release is historical; current maintenance preserves
 registered bibliographic identities and stable entry keys.
 
-Find version DOIs for software, workflows and datasets in the [external deposit index](docs/EXTERNAL-DEPOSITS.md), which also tracks CaltechDATA source records and published K-REx materials as they become available.
+Find version DOIs for software, workflows and datasets in the [external deposit index](docs/EXTERNAL-DEPOSITS.md), which distinguishes confirmed FH* Zenodo community members from versions awaiting inclusion. It also lists CaltechDATA sources and will list published K-REx materials. FHR-Citation v0.3.0 itself is exempt from a separate archive and DOI.
 
 [Download citation.bib](citation.bib) or copy the Chicago bibliography entries below.
 Existing BibTeX keys are preserved. The preprint remains available as a historical

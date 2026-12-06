@@ -2,13 +2,17 @@
 
 Use a version DOI to cite the exact material you used. A Zenodo concept DOI groups the versions of one work. This index also identifies source datasets used by FAIR bioHeaders so their original depositors receive credit.
 
+## FHR-Citation v0.3.0
+
+This documentation release maintains citations for material archived elsewhere. The maintainer [exempted FHR-Citation v0.3.0 from a separate archive and DOI](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/299#issuecomment-7461475966). The specification and toolkit have their own release histories below.
+
 ## Zenodo
 
-Every FAIR bioHeaders Zenodo deposit must be included in the [FH* Zenodo community](https://zenodo.org/communities/fh-/records?q=&l=list&p=1&s=10&sort=newest). For each version DOI, check the public community listing with all versions shown. Record completion only after the exact version appears there.
+Every FAIR bioHeaders Zenodo deposit must be included in the [FH* Zenodo community](https://zenodo.org/communities/fh-/records?q=&l=list&p=1&s=10&sort=newest). For each version DOI, use the all-versions API below and follow its next-page links through the last page. Record completion only after the exact version appears there.
 
 ### Confirmed community members
 
-The [all-versions listing](https://zenodo.org/api/communities/fh-/records?allversions=true&size=25) contained the following 34 version records on December 6, 2026.
+The [all-versions listing](https://zenodo.org/api/communities/fh-/records?allversions=true&size=100) contained the following version records on December 6, 2026.
 
 | Deposited work | Concept DOI | Published versions |
 | --- | --- | --- |
@@ -19,7 +23,7 @@ The historical toolkit has two published records labeled 0.1.1. Both identifiers
 
 ### Published records still requiring community inclusion
 
-These nine version DOIs were absent from the public listing on December 6, 2026. The deposit owner or community coordinator should check for an existing request, submit the existing record if needed, and move each version to the confirmed list after verifying acceptance.
+These version DOIs were absent from the public listing on December 6, 2026. The deposit owner or community coordinator should check for an existing request, submit the existing record if needed, and move each version to the confirmed list after verifying acceptance.
 
 | Deposited work | Concept DOI | Published versions |
 | --- | --- | --- |
@@ -28,9 +32,11 @@ These nine version DOIs were absent from the public listing on December 6, 2026.
 | Earlier workflow hosted in the Tools repository, archived through Dockstore | [23603003](https://doi.org/10.5281/zenodo.23603003) | [v0.8.5](https://doi.org/10.5281/zenodo.23740772), [v0.8.4](https://doi.org/10.5281/zenodo.23733506), [v0.8.3](https://doi.org/10.5281/zenodo.23691948), [v0.8.2](https://doi.org/10.5281/zenodo.23603004) |
 | *Saccharomyces cerevisiae* S288C reference sequence for FAIR-bioHeaders training, sourced from the Saccharomyces Genome Database | [24612253](https://doi.org/10.5281/zenodo.24612253) | [R64.1.1 learner FASTA, provenance and checksums](https://doi.org/10.5281/zenodo.24612254) |
 
+The learner record credits the Saccharomyces Genome Database for the [R64-1-1 source release](https://downloads.yeastgenome.org/sequence/S288C_reference/genome_releases/S288C_reference_genome_R64-1-1_20110203.tgz), identifies the source terms as CC BY 4.0, and requests citation of [Engel et al. (2014)](https://doi.org/10.1534/g3.113.008995).
+
 ## CaltechDATA
 
-These source records belong to the original gene-model depositors. Cite the creators listed on the applicable record when using its data.
+CaltechDATA credits Laura K. Reed on the *Glys* and *S6k* records and Laura Reed on the *Pi3K21B* record. Cite the applicable dataset DOI when reusing its files.
 
 | Source dataset | Deposited file | Dataset DOI |
 | --- | --- | --- |
@@ -44,6 +50,4 @@ The December 6, 2026 audit identified no confirmed public K-REx record to list. 
 
 ## Maintaining this index
 
-When a deposit becomes public, verify its landing page, creators, deposited material and version. Add the host and persistent identifier here, retaining earlier version links. Distinguish federation outputs from third-party source records. Track planned uploads and community requests in the [deposit checklist](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/311) and [Zenodo ledger](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/299).
-
-FHR-Citation v0.3.0 is exempt from independent archival under the [maintainer decision](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/299#issuecomment-7461475966).
+When a deposit becomes public, verify its landing page, creators, deposited material and version. Add the host and persistent identifier here, retaining earlier version links. Distinguish federation outputs from third-party source records. The repository landing page establishes publication, and the public FH* listing establishes community membership. If either changes, refresh the dated tables above. Track upload assignments in the [deposit checklist](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/311) and Zenodo decisions and membership follow-up in the [Zenodo ledger](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/issues/299).
