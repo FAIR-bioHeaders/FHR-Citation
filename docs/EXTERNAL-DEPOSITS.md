@@ -27,6 +27,15 @@ The historical toolkit has two published records labeled 0.1.1. Both identifiers
 
 The learner record credits the Saccharomyces Genome Database for the [R64-1-1 source release](https://downloads.yeastgenome.org/sequence/S288C_reference/genome_releases/S288C_reference_genome_R64-1-1_20110203.tgz), identifies the source terms as CC BY 4.0, and requests citation of [Engel et al. (2014)](https://doi.org/10.1534/g3.113.008995).
 
+### Rust core releases checked December 12, 2026
+
+The two releases below share the [Tools concept DOI](https://doi.org/10.5281/zenodo.6762547). Each exact version also appeared in the public FH* all-versions listing on December 12. This supplements the December 7 inventory without changing its coverage totals.
+
+| GitHub source release | Zenodo version DOI |
+| --- | --- |
+| [core-v0.8.0](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools/releases/tag/core-v0.8.0) | [10.5281/zenodo.25133668](https://doi.org/10.5281/zenodo.25133668) |
+| [core-v0.7.0](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools/releases/tag/core-v0.7.0) | [10.5281/zenodo.25064996](https://doi.org/10.5281/zenodo.25064996) |
+
 ### Published records still requiring community inclusion
 
 These version DOIs were absent from the public listing on December 6, 2026. The deposit owner or community coordinator should check for an existing request, submit the existing record if needed, and move each version to the confirmed list after verifying acceptance.
